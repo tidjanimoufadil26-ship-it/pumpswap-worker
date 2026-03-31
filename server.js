@@ -83,7 +83,7 @@ async function startListener() {
 
   try {
     subscriptionId = solana.onLogs(
-      PUMPSWAP_PROGRAM_ID,
+      { mentions: [PUMPSWAP_PROGRAM_ID] },
       async ({ logs, err, signature }) => {
         if (err) return;
 
@@ -202,4 +202,3 @@ process.on("SIGTERM", async () => {
   httpServer.close();
   process.exit(0);
 });
-
