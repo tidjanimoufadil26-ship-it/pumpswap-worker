@@ -1,0 +1,19 @@
+{
+  "name": "pumpswap-worker",
+  "version": "1.0.0",
+  "description": "PumpSwap new token listener — Render Web Service",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.17.0",
+    "@solana/web3.js": "^1.95.3",
+    "@metaplex-foundation/mpl-token-metadata": "^3.2.1",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+
